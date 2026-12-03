@@ -1,0 +1,41 @@
+.app-loading {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  color: var(--text-muted);
+  background: var(--bg);
+}
+.board {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  background: var(--bg);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--surface);
+}
+
+header span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+header span[role="alert"] {
+  color: var(--danger);
+}
+.board > main {
+  flex: 1;
+  padding: 1.25rem;
+  color: var(--text-muted);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  align-content: start;
+}

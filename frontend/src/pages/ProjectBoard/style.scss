@@ -1,0 +1,29 @@
+.board-header {
+	display: flex;
+	justify-content: space-between;
+  padding-inline: 1.25rem;
+
+	&-left {
+		&-title {
+			margin: 0;
+			font-size: 1.6rem;
+			font-weight: 600;
+			line-height: 1.3;
+			color: var(--text-strong);
+		}
+
+		&-text {
+			margin: 0;
+			font-size: 1rem;
+			line-height: 1.3;
+			color: var(--text-muted);
+		}
+	}
+
+	button {
+		background-color: var(--accent);
+		font-weight: 500;
+		box-shadow: 0 10px 26px 0 color-mix(in srgb, var(--accent) 38%, transparent);
+		border: none;
+	}
+}

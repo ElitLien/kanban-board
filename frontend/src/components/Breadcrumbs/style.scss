@@ -1,0 +1,32 @@
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  padding: 16px 20px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+.breadcrumbs__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #c98bff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.breadcrumbs__link:hover {
+  text-decoration: underline;
+}
+.breadcrumbs__back {
+  font-weight: 700;
+}
+.breadcrumbs__sep {
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+.breadcrumbs__current {
+  color: var(--text-muted);
+}

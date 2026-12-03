@@ -1,0 +1,64 @@
+.login-main {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.85rem;
+
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(
+      900px 400px at 50% 15%,
+      rgba(170, 59, 255, 0.18),
+      transparent 60%
+    );
+  }
+
+  h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.9rem;
+    color: var(--text-strong);
+  }
+
+  button[type="submit"] {
+    width: 100%;
+    margin-top: 0.25rem;
+    border: 1px solid transparent;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: var(--accent-glow);
+
+    &:hover:not(:disabled) {
+      background: var(--accent-hover);
+      border-color: transparent;
+    }
+  }
+  .login-error {
+    margin: 0.25rem 0 0;
+    color: var(--danger);
+    font-size: 0.9rem;
+  }
+  .registration-text {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-muted);
+
+    span {
+      font-weight: 500;
+      color: #C98BFF;
+      cursor: pointer;
+    }
+  }
+}
